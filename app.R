@@ -1,6 +1,4 @@
 #-------------------------------------------------------------
-# Program:    app.Rinstall.packages("rsconnect")
-rsconnect::writeManifest("C:/Users/AA843241/OneDrive - University at Albany - SUNY/Desktop/EPI503")
 # Project:    TB Trends Dashboard: Kazakhstan, Central Asia, USA
 # Data:       WHO Global TB Programme, TB burden estimates
 # Programmer: Aigerim Azamatova
