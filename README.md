@@ -2,7 +2,7 @@
 
 An interactive R Shiny dashboard on tuberculosis (TB) trends in Kazakhstan, compared with Kyrgyzstan, Uzbekistan, Tajikistan, Turkmenistan, Russia and the USA.
 
-**Live app:** [link]
+**Live app:** [https://01a274ca-60c5-1d84-5518-3b806243dda4.share.connect.posit.cloud/]
 
 The project started as my final project for EPI 503 (MS in Epidemiology, University at Albany, SUNY) and was extended into a dashboard.
 
