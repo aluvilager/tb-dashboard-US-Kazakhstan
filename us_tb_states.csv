@@ -1,0 +1,53 @@
+area,abbr,cases_2023,cases_2024,rate_2023,rate_2024
+Alabama,AL,92,90,1.8,1.7
+Alaska,AK,77,91,10.5,12.3
+Arizona,AZ,202,210,2.7,2.8
+Arkansas,AR,82,119,2.7,3.9
+California,CA,2114,2109,5.4,5.3
+Colorado,CO,89,78,1.5,1.3
+Connecticut,CT,66,87,1.8,2.4
+Delaware,DE,21,24,2.0,2.3
+District of Columbia,DC,27,33,3.9,4.7
+Florida,FL,623,675,2.7,2.9
+Georgia,GA,246,254,2.2,2.3
+Hawaii,HI,116,117,8.0,8.1
+Idaho,ID,15,22,0.8,1.1
+Illinois,IL,353,352,2.8,2.8
+Indiana,IN,130,136,1.9,2.0
+Iowa,IA,67,47,2.1,1.4
+Kansas,KS,44,114,1.5,3.8
+Kentucky,KY,75,93,1.6,2.0
+Louisiana,LA,100,116,2.2,2.5
+Maine,ME,26,39,1.9,2.8
+Maryland,MD,201,220,3.2,3.5
+Massachusetts,MA,224,254,3.2,3.6
+Michigan,MI,149,165,1.5,1.6
+Minnesota,MN,160,194,2.8,3.3
+Mississippi,MS,43,49,1.5,1.7
+Missouri,MO,74,85,1.2,1.4
+Montana,MT,8,6,0.7,0.5
+Nebraska,NE,34,41,1.7,2.0
+Nevada,NV,86,75,2.7,2.3
+New Hampshire,NH,14,12,1.0,0.9
+New Jersey,NJ,343,342,3.7,3.6
+New Mexico,NM,41,40,1.9,1.9
+New York State (excludes NYC),NY_rest,210,250,1.9,2.2
+New York City,NYC,679,833,8.1,9.8
+North Carolina,NC,215,249,2.0,2.3
+North Dakota,ND,9,11,1.1,1.4
+Ohio,OH,190,198,1.6,1.7
+Oklahoma,OK,66,65,1.6,1.6
+Oregon,OR,78,87,1.8,2.0
+Pennsylvania,PA,215,228,1.7,1.7
+Rhode Island,RI,27,23,2.4,2.1
+South Carolina,SC,90,83,1.7,1.5
+South Dakota,SD,14,12,1.5,1.3
+Tennessee,TN,116,163,1.6,2.3
+Texas,TX,1242,1279,4.0,4.1
+Utah,UT,34,51,1.0,1.5
+Vermont,VT,3,4,0.5,0.6
+Virginia,VA,207,225,2.4,2.6
+Washington,WA,219,257,2.8,3.2
+West Virginia,WV,14,8,0.8,0.5
+Wisconsin,WI,54,69,0.9,1.2
+Wyoming,WY,2,4,0.3,0.7
